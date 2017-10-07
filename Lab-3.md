@@ -3,6 +3,7 @@
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear regression. 
 ### Description:
 #### Data set: 
+Source: http://college.cengage.com/mathematics/brase/understandable_statistics/7e/students/datasets/slr/frames/frame.html
 * X = annual franchise fee ($1000)
 * Y = start up cost ($1000)
 for a pizza franchise
