@@ -7,7 +7,7 @@ Implement the Logistic regression with new data set which is not used in class.
 * Petal length
 * Versicolor or Virginica 
 ### Screenshots:
-## Plotting:
+#### Plotting:
 ![](https://github.com/bharathkumarna/Python-Deep-Learning-Lab-Assignments/blob/master/Lab-4/documentation/1.png)
-## TensorBoard:
+#### TensorBoard:
 ![](https://github.com/bharathkumarna/Python-Deep-Learning-Lab-Assignments/blob/master/Lab-4/documentation/2.PNG)
